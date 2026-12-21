@@ -1,0 +1,4 @@
+interface:
+  display_name: "Full-Stack Solo Entrepreneur"
+  short_description: "สร้างเว็บคนเดียว ตั้งแต่หน้าแรกจนถึง CI/CD และการขยายระบบ"
+  default_prompt: "$solo ตรวจโปรเจกต์นี้แล้วแนะนำสิ่งที่ต้องแก้ก่อนเปิดรับลูกค้าจริง"
